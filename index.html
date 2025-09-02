@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App Store Search</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Status Bar -->
+    <div class="status-bar">
+      <div class="time">1:20</div>
+      <div class="status-icons">
+        <div class="signal-bars">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+        <div class="wifi-icon">📶</div>
+        <div class="battery">
+          <div class="battery-level"></div>
+          <div class="battery-bolt">⚡</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <h1 class="title">Search</h1>
+      <div class="profile-pic">👨</div>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+      <div class="search-bar">
+        <div class="search-icon">🔍</div>
+        <input type="text" placeholder="Games, Apps, Stories, and More" class="search-input" />
+      </div>
+    </div>
+
+    <!-- Discover Section -->
+    <section class="discover-section">
+      <h2 class="section-title">Discover</h2>
+      <div class="discover-items">
+        <span class="discover-item">QRコード</span>
+        <span class="discover-item">セブン</span>
+        <span class="discover-item">カラオケ</span>
+        <span class="discover-item">マイクラ</span>
+      </div>
+    </section>
+
+    <!-- Suggested Section -->
+    <section class="suggested-section">
+      <h2 class="section-title">Suggested</h2>
+      <div class="app-list">
+        <!-- Starbucks -->
+        <div class="app-item">
+          <div class="app-icon starbucks-icon">👕</div>
+          <div class="app-info">
+            <div class="app-name">Starbucks</div>
+            <div class="app-category">Utility</div>
+          </div>
+          <div class="app-price">
+            <div class="price-button">¥300</div>
+            <div class="price-note">In-App Purchases</div>
+          </div>
+        </div>
+
+        <!-- Pizza Hut -->
+        <div class="app-item">
+          <div class="app-icon pizza-hut-icon">🍃</div>
+          <div class="app-info">
+            <div class="app-name">Pizza Hut</div>
+            <div class="app-category">Utility</div>
+          </div>
+          <div class="app-price">
+            <div class="price-button">¥320</div>
+            <div class="price-note">In-App Purchases</div>
+          </div>
+        </div>
+
+        <!-- Apple -->
+        <div class="app-item">
+          <div class="app-icon apple-icon">🏔️</div>
+          <div class="app-info">
+            <div class="app-name">Apple</div>
+            <div class="app-category">Utility</div>
+          </div>
+          <div class="app-price">
+            <div class="price-button">¥900</div>
+            <div class="price-note">In-App Purchases</div>
+          </div>
+        </div>
+
+        <!-- Sony -->
+        <div class="app-item">
+          <div class="app-icon sony-icon">⚙️</div>
+          <div class="app-info">
+            <div class="app-name">Sony</div>
+            <div class="app-category">Utility</div>
+          </div>
+          <div class="app-price">
+            <div class="price-button">¥400</div>
+            <div class="price-note">In-App Purchases</div>
+          </div>
+        </div>
+
+        <!-- Nintendo -->
+        <div class="app-item">
+          <div class="app-icon nintendo-icon">☕</div>
+          <div class="app-info">
+            <div class="app-name">Nintendo</div>
+            <div class="app-category">Utility</div>
+          </div>
+          <div class="app-price">
+            <div class="price-button">¥100</div>
+            <div class="price-note">In-App Purchases</div>
+          </div>
+        </div>
+
+        <!-- MasterCard -->
+        <div class="app-item">
+          <div class="app-icon mastercard-icon">🕶️</div>
+          <div class="app-info">
+            <div class="app-name">MasterCard</div>
+            <div class="app-category">Utility</div>
+          </div>
+          <div class="app-price">
+            <div class="price-button">¥200</div>
+            <div class="price-note">In-App Purchases</div>
+          </div>
+        </div>
+
+        <!-- Facebook -->
+        <div class="app-item">
+          <div class="app-icon facebook-icon">⭐</div>
+          <div class="app-info">
+            <div class="app-name">Facebook</div>
+            <div class="app-category">Utility</div>
+          </div>
+          <div class="app-price">
+            <div class="price-button">¥450</div>
+            <div class="price-note">In-App Purchases</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <div class="nav-item">
+        <div class="nav-icon">📄</div>
+        <div class="nav-label">Today</div>
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon">🚀</div>
+        <div class="nav-label">Games</div>
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon">📱</div>
+        <div class="nav-label">Apps</div>
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon">🎮</div>
+        <div class="nav-label">Arcade</div>
+      </div>
+      <div class="nav-item active">
+        <div class="nav-icon">🔍</div>
+        <div class="nav-label">Search</div>
+      </div>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>
